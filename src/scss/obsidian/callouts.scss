@@ -15,8 +15,8 @@ body {
 
 .callout {
   border: var(--callout-border-width) solid
-    rgba(var(--callout-color), var(--callout-border-opacity));
-  background-color: rgba(var(--callout-color), 0.2);
+    color-mix(in srgb, var(--callout-color) calc(var(--callout-border-opacity) * 100%), transparent);
+  background-color: color-mix(in srgb, var(--callout-color) 20%, transparent);
   padding: 16px 12px;
 
   & .callout-icon {
@@ -38,7 +38,7 @@ body {
 ————————————————————————————————————————————————————————— */
 .callout[data-callout='annotation'], // ^ custom
 .callout[data-callout='note'] {
-  --callout-color: 104, 145, 181;
+  --callout-color: rgb(104, 145, 181);
 
   & .callout-icon {
     background-color: currentcolor;
@@ -49,7 +49,7 @@ body {
 .callout[data-callout="abstract"],
 .callout[data-callout="summary"],
 .callout[data-callout="tldr"] {
-  --callout-color: 104, 145, 181;
+  --callout-color: rgb(104, 145, 181);
 
   & .callout-icon {
     background-color: currentcolor;
@@ -59,7 +59,7 @@ body {
 
 .callout[data-callout="info"],
 .callout[data-callout="todo"] {
-  --callout-color: 99, 149, 156;
+  --callout-color: rgb(99, 149, 156);
 }
 
 .callout[data-callout="info"] .callout-icon {
@@ -75,7 +75,7 @@ body {
 .callout[data-callout="tip"],
 .callout[data-callout="hint"],
 .callout[data-callout="important"] {
-  --callout-color: 92, 153, 124;
+  --callout-color: rgb(92, 153, 124);
 }
 
 .callout:where(
@@ -100,7 +100,7 @@ body {
 .callout[data-callout='success'],
 .callout[data-callout='check'],
 .callout[data-callout='done'] {
-  --callout-color: 102, 153, 97;
+  --callout-color: rgb(102, 153, 97);
 }
 
 .callout:where(
@@ -127,7 +127,7 @@ body {
 .callout[data-callout='question'],
 .callout[data-callout='help'],
 .callout[data-callout='faq'] {
-  --callout-color: 141, 147, 25;
+  --callout-color: rgb(141, 147, 25);
 
   & .callout-icon {
     background-color: currentcolor;
@@ -144,7 +144,7 @@ body {
 .callout[data-callout='warning'],
 .callout[data-callout='caution'],
 .callout[data-callout='attention'] {
-  --callout-color: 184, 131, 0;
+  --callout-color: rgb(184, 131, 0);
 }
 
 .callout:where(
@@ -181,7 +181,7 @@ body {
 .callout[data-callout="failure"],
 .callout[data-callout="fail"],
 .callout[data-callout="missing"] {
-  --callout-color: 226, 105, 52;
+  --callout-color: rgb(226, 105, 52);
 
   & .callout-icon {
     background-color: currentcolor;
@@ -197,7 +197,7 @@ body {
 .callout[data-callout='negative'], // ^ custom
 .callout[data-callout='danger'],
 .callout[data-callout='error'] {
-  --callout-color: 243, 90, 55;
+  --callout-color: rgb(243, 90, 55);
 }
 
 .callout:where([data-callout="danger"], [data-callout="error"]) .callout-icon {
@@ -223,7 +223,7 @@ body {
 
 .callout[data-callout="debug"],
 .callout[data-callout="bug"] {
-  --callout-color: 236, 90, 118;
+  --callout-color: rgb(236, 90, 118);
 
   & .callout-icon {
     background-color: currentcolor;
@@ -234,7 +234,7 @@ body {
 .callout[data-callout='event'], // ^ custom
 .callout[data-callout='reference'], // ^ custom
 .callout[data-callout='example'] {
-  --callout-color: 165, 119, 218;
+  --callout-color: rgb(165, 119, 218);
 }
 
 .callout[data-callout="example"] .callout-icon {
@@ -264,7 +264,7 @@ body {
 
 .callout[data-callout="law"],
 .callout[data-callout="rule"] {
-  --callout-color: 243, 189, 79;
+  --callout-color: rgb(243, 189, 79);
 
   & .callout-icon {
     background-color: hsl(40.2deg, 87.2%, 63.1%);
@@ -273,7 +273,7 @@ body {
 }
 
 .callout[data-callout="proof"] {
-  --callout-color: 254, 184, 113;
+  --callout-color: rgb(254, 184, 113);
 
   & .callout-icon {
     background-color: hsl(30.2deg, 98.6%, 72%);
