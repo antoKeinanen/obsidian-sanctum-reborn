@@ -3,10 +3,8 @@
 body {
   /*	Font Settings
 ————————————————————————————————————————————————————————— */
-  font-feature-settings:
-    "ss05",
-    "ss02" on; // 'zero'
-
+  // Keep disambiguation without enabling Inter's circled characters (ss05).
+  font-feature-settings: "ss02" on;
   -webkit-font-smoothing: subpixel-antialiased;
 
   // text-rendering: geometricPrecision;
